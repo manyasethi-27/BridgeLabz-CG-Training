@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class PS3 {
+public class NextDateCalculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

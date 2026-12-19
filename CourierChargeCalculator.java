@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class PS2 {
+public class CourierChargeCalculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
